@@ -1,0 +1,8 @@
+# Dataset layout used for training (dataset itself is not included in this repo)
+path: Knife_Detection/DataSet
+
+train: images/train
+val: images/val
+
+nc: 1
+names: ['knife']

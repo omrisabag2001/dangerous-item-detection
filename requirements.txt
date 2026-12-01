@@ -1,0 +1,8 @@
+ultralytics
+segment-anything
+torch
+torchvision
+opencv-python
+matplotlib
+numpy
+reportlab

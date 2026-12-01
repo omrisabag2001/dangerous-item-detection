@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.venv/
+.venv.nosync/
+.idea/
+.DS_Store
+outputs/
+models/
+runs/
+Knife_Detection/
+data/*
+!data/.gitkeep
+yolov8*.pt
+.git.nosync/

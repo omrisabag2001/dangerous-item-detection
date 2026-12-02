@@ -17,6 +17,8 @@ assigns a risk level, and writes a visual result plus a text/PDF report.
 |-----------|--------|--------|-----------|
 | 0.88      | 0.87   | 0.90   | 0.54      |
 
+![Training curves](assets/training_curves.png)
+
 The trained weights are in `weights/best.pt` (optimizer state stripped).
 
 ## Pipeline
